@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Dynamic Island: Floating Bar (AltronApps)</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #111113;
+      --card: #1c1c1e;
+      --border: #2c2c2e;
+      --text: #ffffff;
+      --muted: #aeaeb2;
+      --accent: #0a84ff;
+      --green: #30d158;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f2f2f7;
+        --surface: #ffffff;
+        --card: #ffffff;
+        --border: #d1d1d6;
+        --text: #000000;
+        --muted: #3c3c43;
+        --accent: #0071e3;
+        --green: #248a3d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 18px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(48, 209, 88, 0.16);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.4px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Privacy-First · On-Device Processing</span>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        <strong>App:</strong> Dynamic Island: Floating Bar (<code>com.altronapps.dynamicisland</code>)<br />
+        <strong>Developer:</strong> AltronApps &nbsp;·&nbsp; <strong>Effective Date:</strong> January 1, 2027
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>1. Our Privacy Commitment</h2>
+      <p>
+        AltronApps built <strong>Dynamic Island: Floating Bar</strong> as a privacy-first utility.
+        Your notifications, music playback details, call notifications, and optional calendar events
+        are processed <strong>strictly on your device in volatile memory</strong>. We never upload,
+        sell, or store your personal messages or notification content on external servers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Permissions &amp; How They Are Used</h2>
+      <ul>
+        <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Required to render the floating Dynamic Island pill at the top of your screen.</li>
+        <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>):</strong> Optional. Used strictly on-device to display notification previews, media playback controls, navigation cards, and incoming call indicators inside the floating pill. Notification text is never saved to disk or transmitted off your device.</li>
+        <li><strong>Post Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Required on Android 13+ to display the ongoing foreground service notification (with a one-tap Emergency Hide action) and timer completion alerts.</li>
+        <li><strong>Calendar Access (<code>READ_CALENDAR</code>):</strong> Strictly optional and requested only if you explicitly enable the Calendar Live Activity. Used locally on-device to show upcoming meeting countdowns; event titles and times never leave your phone.</li>
+        <li><strong>Foreground Service &amp; Boot Completed:</strong> Keeps the user-enabled floating overlay running reliably and restores your enabled state after a device restart.</li>
+      </ul>
+      <p>
+        <strong>Permissions We Never Request:</strong> We do <strong>not</strong> use Android's
+        <code>AccessibilityService</code>, and we never request Contacts, SMS, Call Logs, Camera,
+        Microphone, or Call Recording permissions.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li><strong>Preferences (DataStore):</strong> Your theme, island dimensions, positioning offsets, gesture mappings, and feature toggles are saved locally on your device.</li>
+        <li><strong>Local Diagnostics Log (Room Database):</strong> Sanitized operational events (such as service start/stop or permission status changes) are stored locally to help you troubleshoot reliability. These logs never contain notification text, message content, or personal identifiers, and can be cleared at any time in the Reliability Center.</li>
+        <li><strong>Backup &amp; Restore:</strong> Exporting a backup creates a JSON file of your UI preferences only, saved to the location you choose via Android's Storage Access Framework.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Third-Party Services (Ads &amp; Billing)</h2>
+      <p>
+        To offer a sustainable free tier alongside optional premium upgrades, the app integrates two
+        official Google Play services:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Play Billing:</strong> Processes optional Monthly, Yearly, and Lifetime
+          AltronApps Pro purchases. AltronApps never sees or stores your payment card details.
+          See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Google Mobile Ads (AdMob):</strong> Displayed only inside the main application on
+          the free tier (never inside the floating island or during onboarding). AdMob may collect
+          device identifiers (such as the Advertising ID), coarse interaction diagnostics, and IP
+          address to serve and measure ads in accordance with
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policies</a>.
+          Upgrading to AltronApps Pro disables in-app ads.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Dynamic Island: Floating Bar is a general-audience Android personalization utility and does
+        not knowingly collect personal information from children under 13 (or the applicable age of
+        digital consent in your jurisdiction).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Data Deletion &amp; Your Controls</h2>
+      <p>
+        Because we do not create user accounts or store your notification content on remote servers,
+        you have complete local control at all times:
+      </p>
+      <ul>
+        <li>Clear local diagnostic logs inside <strong>Settings → Reliability Center → Clear Diagnostics</strong>.</li>
+        <li>Revoke Overlay, Notification Access, or Calendar permissions at any time in Android Settings.</li>
+        <li>Uninstall the app to permanently delete all locally stored preferences and diagnostic records.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy if new features or legal requirements are introduced. Any
+        updates will be reflected by the "Effective Date" at the top of this page.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions or privacy requests regarding Dynamic Island: Floating Bar,
+        please contact AltronApps at:
+        <br />
+        <strong>Email:</strong> <a href="mailto:support@altronapps.com">support@altronapps.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2027 AltronApps. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
